@@ -92,6 +92,6 @@ ERIC-Robotics-Navigation/
 - Further edge optimization.
 
 ## 12. Author
-Name: [Your Full Name]
-Email: [Your Email]
-GitHub: [Your GitHub Username]
+Name: Kosuri Javali
+Email: kosurijavali05@gmail.com
+GitHub: kosuri-javali
