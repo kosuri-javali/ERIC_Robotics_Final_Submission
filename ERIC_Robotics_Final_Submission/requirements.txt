@@ -1,0 +1,12 @@
+ultralytics==8.4.225
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+Pillow
+gradio
+onnx
+onnxruntime
+openvino
